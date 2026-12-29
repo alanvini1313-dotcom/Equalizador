@@ -1,2 +1,1 @@
 # Equalizador
-Jogo
